@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Rates Manara</string>
+    <string name="site_url" translatable="false">https://rates.manaralights.com</string>
+    <string name="site_host" translatable="false">manaralights.com</string>
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_no_internet_desc">Please check your connection and try again.</string>
+    <string name="error_load_failed">Couldn\'t load the page</string>
+    <string name="error_load_failed_desc">Something went wrong while loading rates.manaralights.com.</string>
+    <string name="retry">Retry</string>
+    <string name="content_description_app_icon">App icon</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <color name="brand_primary">#0B3D62</color>
+    <color name="brand_primary_dark">#072944</color>
+    <color name="brand_accent">#F2B807</color>
+    <color name="background_light">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="text_primary_light">#1A1A1A</color>
+    <color name="text_primary_dark">#F2F2F2</color>
+    <color name="status_bar">#072944</color>
+</resources>
